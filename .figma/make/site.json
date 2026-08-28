@@ -1,0 +1,10 @@
+{
+  "description": "Streamline GeM procurement with AI-driven bid compliance verification, ensuring accurate evaluations and efficient decision-making for government and enterprise users.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
