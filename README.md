@@ -166,8 +166,8 @@ AIBidCompliancePlatform/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/VishnuVardhan-719/SIH_HEXACODE.git
-   cd SIH_HEXACODE
+   git clone https://github.com/VishnuVardhan-719/gem-compliance-intelligence.git
+   cd gem-compliance-intelligence
    ```
 
 2. Install dependencies:
@@ -200,4 +200,4 @@ npm run build
 | **Hackathon** | Smart India Hackathon 2026 |
 | **Problem Statement** | ID 26100 — AI-Powered Integrated Bid Compliance Verification Platform for GeM Procurement |
 | **Team Name** | **HexaCode** |
-| **Repository** | [VishnuVardhan-719/SIH_HEXACODE](https://github.com/VishnuVardhan-719/SIH_HEXACODE) |
+| **Repository** | [VishnuVardhan-719/gem-compliance-intelligence](https://github.com/VishnuVardhan-719/gem-compliance-intelligence) |
