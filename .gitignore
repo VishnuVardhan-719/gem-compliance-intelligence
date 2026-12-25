@@ -18,3 +18,7 @@ logs/
 # beside it.
 /.plugins/
 /.opencode-skills/
+
+# Local agent / editor artifacts
+AGENTS.md
+CLAUDE.md

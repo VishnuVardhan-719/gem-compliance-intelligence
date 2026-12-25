@@ -160,7 +160,7 @@ AIBidCompliancePlatform/
 
 ### Prerequisites
 - Node.js (v18.0.0 or higher)
-- npm or pnpm
+- npm
 
 ### Installation
 
